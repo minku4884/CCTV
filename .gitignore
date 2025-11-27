@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Model files
+*.pt
+*.onnx
+*.h5
+
+# Training data & videos
+data_fall/
+dataset/
+*.mp4
+*.avi
+*.mov
+
+# Node / frontend
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
